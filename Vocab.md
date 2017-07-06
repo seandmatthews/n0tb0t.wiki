@@ -1,3 +1,8 @@
+# Vocab
+This page contains definitions of various terms, contributors are advised to use these terms when communicating with other contributors while developing n0tb0t to improve technical clarity of communications.
+
+##Command
+
 chat command: User input in a text stream read by the bot that provokes code execution.
 
     i.e.    Metruption: !ogod words
@@ -11,6 +16,7 @@ command module: A python module which is executed when n0tb0t recieves a chat co
 
 command: An encapsulation of the two above. Used to refer to a chat command and its associated command module together as a whole.
 
+## Bot
 
 bot: This refers to some bot and is intentionally very vague. For use in casual or nontechnical conversation where semantics aren't critical enough to warrent being more specific.
 
@@ -18,6 +24,7 @@ bot: This refers to some bot and is intentionally very vague. For use in casual 
 
 bot class: A python class that manages multiple concurrently running service classes.
 
+## Service
 
 service: An external service that n0tb0t interfaces with using a service class.
 
