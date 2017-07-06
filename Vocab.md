@@ -20,7 +20,7 @@ command: An encapsulation of the two above. Used to refer to a chat command and 
 
 bot: This refers to some bot and is intentionally very vague. For use in casual or nontechnical conversation where semantics aren't critical enough to warrent being more specific.
 
-    i.e. Hey guys I'm going to go work on the bot.
+    i.e.    Hey guys I'm going to go work on the bot.
 
 bot class: A python class that manages multiple concurrently running service classes.
 
@@ -28,9 +28,21 @@ bot class: A python class that manages multiple concurrently running service cla
 
 service: An external service that n0tb0t interfaces with using a service class.
 
-    i.e. twitch, discord, beam
+    i.e.    twitch, discord, beam
+
 
 service class: A python class that manages n0tb0t's interactions with various servies.
 
     i.e.    the twitch service class manages n0tb0t's interactions with the twitch service.
             the discord service class manages n0tb0t's interactions with the discord service.
+
+### Message
+
+chat message: A message sent by a user to a service.
+
+message class: A python class containing useful information about a chat message.
+
+    i.e.    the generic message class contains information about a chat message relevant to every service class
+            the twitch message class contains information relevant only to the twitch service
+
+response message: A message sent by n0tb0t to a service.
